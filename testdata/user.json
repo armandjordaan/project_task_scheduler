@@ -1,0 +1,12 @@
+{
+  "name": "Armand",
+  "occupation": "Software Developer",
+  "contact": {
+    "email": "armand@example.com",
+    "location": "Europe"
+  },
+  "projects": [
+    { "id": 1, "title": "Rust CLI", "status": "Completed" },
+    { "id": 2, "title": "Web API", "status": "In Progress" }
+  ]
+}
